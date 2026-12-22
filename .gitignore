@@ -1,0 +1,73 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+build/
+.vite/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Private runtime data
+database/
+logs/
+backups/
+reports/
+datasets/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.jsonl
+*.log
+*.pcap
+*.pcapng
+
+# Legacy project files
+legacy/
+fontend/
+DNS_Spoofing.py
+detection.py
+packet_capture_backup.py
+*.bak
+
+# Trained model artifacts
+*.pkl
+*.joblib
+*.h5
+*.onnx
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Automated test reports
+test-results.xml
+coverage.xml
+
+# Additional private credential files
+*.pfx
+*.p12
+credentials.json
+secrets.json
