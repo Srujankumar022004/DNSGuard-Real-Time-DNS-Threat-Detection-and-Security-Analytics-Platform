@@ -12,6 +12,44 @@
 ![Version](https://img.shields.io/badge/Version-1.1.0-blue)
 [![DNSGuard CI](https://github.com/Srujankumar022004/DNSGuard-Real-Time-DNS-Threat-Detection-and-Security-Analytics-Platform/actions/workflows/ci.yml/badge.svg)](https://github.com/Srujankumar022004/DNSGuard-Real-Time-DNS-Threat-Detection-and-Security-Analytics-Platform/actions/workflows/ci.yml)
 
+
+
+## Live Interactive Demo
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Online-brightgreen)](https://dnsguard-security.netlify.app)
+
+| Resource | Link |
+|---|---|
+| Live Security Dashboard | [Launch DNSGuard](https://dnsguard-security.netlify.app) |
+| Interactive Attack Simulation | [Run Simulations](https://dnsguard-security.netlify.app/simulation) |
+| Backend API | [FastAPI Documentation](https://dnsguard-real-time-dns-threat-detection.onrender.com/docs) |
+
+DNSGuard is publicly deployed using Netlify for the React frontend and Render for the FastAPI backend.
+
+### Public Demo Features
+
+- Interactive SOC-inspired security dashboard.
+- Seven controlled DNS threat simulation scenarios.
+- Rule-based threat scoring from 0 to 100.
+- Security alerts and DNS packet evidence.
+- Synthetic DNS traffic and analytics.
+- Isolated demo database.
+- API rate limiting and request validation.
+- Protection against unauthorized event submission.
+
+### Validation Results
+
+- 51 automated regression tests passed locally.
+- All seven cloud simulation scenarios passed.
+- Public accessibility verified using an incognito browser.
+- Cloud backend health verified.
+- Unauthorized event submission rejected with HTTP 403.
+- Invalid simulation scenarios rejected with HTTP 422.
+
+**Note:** The public demo uses synthetic DNS data.
+No real attack packets are transmitted.
+Free cloud hosting may experience cold-start delays.
+
 ## Project Overview
 
 DNSGuard is a cybersecurity monitoring prototype designed to
