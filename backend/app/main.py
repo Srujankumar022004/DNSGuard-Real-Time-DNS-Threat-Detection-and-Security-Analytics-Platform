@@ -8,6 +8,7 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 
 from backend.app.routes.analytics import router as analytics_router
+from backend.app.routes.simulation import router as simulation_router
 
 from backend.app.config import APP_NAME, APP_VERSION
 
@@ -39,6 +40,7 @@ app = FastAPI(
 
 # Analytics Router
 app.include_router(analytics_router)
+app.include_router(simulation_router)
 
 
 # Root Endpoint

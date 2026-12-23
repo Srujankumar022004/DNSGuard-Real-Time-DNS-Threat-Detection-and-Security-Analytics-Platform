@@ -5,6 +5,7 @@ import {
   ShieldAlert,
   FileText,
   Settings,
+  FlaskConical,
 } from "lucide-react";
 
 import { NavLink } from "react-router-dom";
@@ -29,6 +30,11 @@ const menuItems = [
     name: "Reports",
     path: "/analytics",
     icon: FileText,
+  },
+  {
+  name: "Attack Simulation",
+  path: "/simulation",
+  icon: FlaskConical,
   },
   {
     name: "Settings",
@@ -105,7 +111,7 @@ export default function Sidebar() {
         </p>
 
         <p className="mt-1 text-xs text-slate-500">
-          Version 1.0.0
+          Version 1.1.0
         </p>
 
       </div>

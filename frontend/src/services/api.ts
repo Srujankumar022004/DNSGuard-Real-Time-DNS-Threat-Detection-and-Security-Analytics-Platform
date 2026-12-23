@@ -14,6 +14,11 @@ import type {
   SecurityAlertsResponse,
 } from "../types/alerts";
 
+import type {
+  SimulationScenariosResponse,
+  SimulationResponse,
+} from "../types/simulation";
+
 const api = axios.create({
   baseURL: "/api",
   timeout: 10000,
@@ -107,4 +112,32 @@ export const getSecurityAlerts = async (
   return data;
 };
 
+
+// DNS Simulation Scenarios
+export const getSimulationScenarios =
+  async (): Promise<SimulationScenariosResponse> => {
+    const response =
+      await api.get<SimulationScenariosResponse>(
+        "/simulation/scenarios"
+      );
+
+    return response.data;
+  };
+
+// Run DNS Security Simulation
+export const runSimulation = async (
+  scenario: string
+): Promise<SimulationResponse> => {
+  const response =
+    await api.post<SimulationResponse>(
+      "/simulation/run",
+      { scenario }
+    );
+
+  if (response.data.status !== "success") {
+    throw new Error("DNS simulation failed");
+  }
+
+  return response.data;
+};
 export default api;

@@ -16,6 +16,7 @@ const Traffic = lazy(() => import("./pages/Traffic"));
 const Alerts = lazy(() => import("./pages/Alerts"));
 const Analytics = lazy(() => import("./pages/Analytics"));
 const Settings = lazy(() => import("./pages/Settings"));
+const Simulation = lazy(() => import("./pages/Simulation"));
 
 // Page loading indicator
 function PageLoader() {
@@ -93,6 +94,15 @@ export default function App() {
               <Suspense fallback={<PageLoader />}>
                 <Settings />
               </Suspense>
+            }
+          />
+
+          <Route
+           path="simulation"
+           element={
+             <Suspense fallback={<PageLoader />}>
+                <Simulation />
+             </Suspense>
             }
           />
 
