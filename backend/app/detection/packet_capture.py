@@ -472,7 +472,7 @@ def print_summary():
 
     print("\n" + "=" * 65)
 
-    print("DNSGuard AI 2027 - Monitoring Summary")
+    print("DNSGuard - Monitoring Summary")
 
     print("=" * 65)
 
@@ -537,7 +537,7 @@ def start_capture(interface):
 
     logger.info("=" * 65)
 
-    logger.info("DNSGuard AI 2027 - Version 1.1")
+    logger.info("DNSGuard - Version 1.1")
 
     logger.info("Integrated DNS Security Monitoring Engine")
 
@@ -638,7 +638,7 @@ if __name__ == "__main__":
 
     parser = argparse.ArgumentParser(
         description=(
-            "DNSGuard AI 2027 - "
+            "DNSGuard - "
             "DNS Security Monitoring Engine v1.1"
         )
     )

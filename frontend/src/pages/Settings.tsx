@@ -163,7 +163,7 @@ export default function Settings() {
   const systemInformation = [
     {
       label: "Application",
-      value: "DNSGuard AI 2027",
+      value: "DNSGuard",
     },
     {
       label: "Application Type",
@@ -548,14 +548,14 @@ export default function Settings() {
           <Info className="h-6 w-6 text-cyan-400" />
 
           <h2 className="text-lg font-semibold text-white">
-            About DNSGuard AI 2027
+            About DNSGuard
           </h2>
 
         </div>
 
         <p className="mt-4 text-sm leading-relaxed text-slate-400">
 
-          DNSGuard AI 2027 is a cybersecurity platform
+          DNSGuard is a cybersecurity platform
           designed for DNS traffic monitoring, suspicious
           activity detection, threat assessment and
           security analytics within an authorized
@@ -582,7 +582,7 @@ export default function Settings() {
 
       <div className="border-t border-slate-800 pt-4 text-center text-xs text-slate-500">
 
-        DNSGuard AI 2027 | System Configuration and Management
+        DNSGuard | System Configuration and Management
 
       </div>
 

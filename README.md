@@ -1,5 +1,5 @@
 
-# DNSGuard AI 2027
+# DNSGuard — Real-Time DNS Threat Detection and Security Analytics Platform
 
 ### Real-Time DNS Spoofing Detection and Security Monitoring System
 
@@ -13,7 +13,7 @@
 
 ## Project Overview
 
-DNSGuard AI 2027 is a cybersecurity monitoring prototype designed to
+DNSGuard is a cybersecurity monitoring prototype designed to
 identify suspicious DNS activity through real-time packet analysis,
 DNS transaction correlation, rule-based anomaly detection, and
 risk-based threat scoring.
@@ -123,7 +123,7 @@ is primarily applied to DNS responses.
 ## Project Structure
 
 ```text
-DNSGuard-AI-2027/
+DNSGuard/
 ├── .github/
 │   └── workflows/
 │       └── ci.yml
@@ -440,4 +440,4 @@ Security Engineering, and Full-Stack Development.
 
 ---
 
-DNSGuard AI 2027 | Version 1.1.0
+DNSGuard | Version 1.1.0

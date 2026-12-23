@@ -1,9 +1,9 @@
 
-# DNSGuard AI 2027 — System Architecture
+# DNSGuard — System Architecture
 
 ## 1. Architecture Overview
 
-DNSGuard AI 2027 follows a modular architecture that separates
+DNSGuard follows a modular architecture that separates
 network packet capture, DNS processing, security detection,
 threat scoring, data persistence, API services, and frontend
 visualization.
@@ -344,4 +344,4 @@ Planned extensions include:
 
 ---
 
-DNSGuard AI 2027 — Architecture Documentation
+DNSGuard — Architecture Documentation

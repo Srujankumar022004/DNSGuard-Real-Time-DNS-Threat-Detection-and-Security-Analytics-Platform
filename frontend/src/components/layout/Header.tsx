@@ -25,7 +25,7 @@ export default function Header({
         </h2>
 
         <p className="mt-1 text-sm text-slate-400">
-          DNSGuard AI 2027 Monitoring Platform
+          DNSGuard Monitoring Platform
         </p>
       </div>
 

@@ -192,7 +192,7 @@ export default function DnsEventDetails({
       <div className="mb-6 flex items-start justify-between gap-4 border-b border-slate-800 pb-5">
         <div>
           <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-blue-400">
-            DNSGuard AI 2027
+            DNSGuard
           </p>
 
           <h2
@@ -403,7 +403,7 @@ export default function DnsEventDetails({
       </details>
 
       <div className="mt-6 border-t border-slate-800 pt-4 text-center text-xs text-slate-500">
-        DNSGuard AI 2027 | Security Operations Center
+        DNSGuard | Security Operations Center
       </div>
     </dialog>
   );

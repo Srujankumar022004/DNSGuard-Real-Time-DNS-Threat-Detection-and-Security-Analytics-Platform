@@ -191,7 +191,7 @@ if __name__ == "__main__":
     }
 
     print("=" * 55)
-    print("DNSGuard AI 2027 - Threat Scoring Engine")
+    print("DNSGuard - Threat Scoring Engine")
     print("=" * 55)
 
     for test_name, alerts in test_cases.items():

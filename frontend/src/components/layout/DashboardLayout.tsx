@@ -50,7 +50,7 @@ export default function DashboardLayout() {
 
         <footer className="border-t border-slate-800 px-6 py-4 text-center text-xs text-slate-500">
 
-          DNSGuard AI 2027 | DNS Spoofing Detection
+          DNSGuard | DNS Spoofing Detection
           and Network Security Monitoring System
 
         </footer>

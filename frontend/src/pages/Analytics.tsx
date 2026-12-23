@@ -450,7 +450,7 @@ export default function Analytics() {
 
       <div className="border-t border-slate-800 pt-4 text-center text-xs text-slate-500">
 
-        DNSGuard AI 2027 | Advanced Security Analytics
+        DNSGuard | Advanced Security Analytics
 
       </div>
 

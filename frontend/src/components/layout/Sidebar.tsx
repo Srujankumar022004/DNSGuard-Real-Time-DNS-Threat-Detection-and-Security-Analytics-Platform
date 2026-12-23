@@ -56,7 +56,7 @@ export default function Sidebar() {
             </h1>
 
             <p className="text-xs text-cyan-400">
-              AI 2027
+              DNS Security
             </p>
           </div>
 
@@ -101,7 +101,7 @@ export default function Sidebar() {
       <div className="border-t border-slate-800 p-5">
 
         <p className="text-sm font-semibold text-slate-300">
-          DNSGuard AI 2027
+          DNSGuard
         </p>
 
         <p className="mt-1 text-xs text-slate-500">

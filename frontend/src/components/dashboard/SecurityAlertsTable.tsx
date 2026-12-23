@@ -455,7 +455,7 @@ export default function SecurityAlertsTable() {
       )}
 
       <div className="mt-6 border-t border-slate-800 pt-4 text-center text-xs text-slate-500">
-        DNSGuard AI 2027 | Security Alert Investigation
+        DNSGuard | Security Alert Investigation
       </div>
 
     </section>
