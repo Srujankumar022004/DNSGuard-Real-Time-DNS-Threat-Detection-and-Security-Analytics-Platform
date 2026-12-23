@@ -9,8 +9,18 @@ from pydantic import BaseModel, Field
 
 from backend.app.routes.analytics import router as analytics_router
 from backend.app.routes.simulation import router as simulation_router
+from backend.app.services.demo_data import seed_demo_data
+from backend.app.middleware.rate_limit import (
+    simulation_rate_limit
+)
 
-from backend.app.config import APP_NAME, APP_VERSION
+from backend.app.config import (
+        APP_NAME,
+            APP_VERSION,
+                APP_MODE,
+                    DEMO_MODE
+                    )
+
 
 from backend.app.services.database import (
     initialize_database,
@@ -23,6 +33,8 @@ from backend.app.services.database import (
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     initialize_database()
+    if DEMO_MODE:
+        seed_demo_data()
     yield
 
 
@@ -41,6 +53,8 @@ app = FastAPI(
 # Analytics Router
 app.include_router(analytics_router)
 app.include_router(simulation_router)
+if DEMO_MODE:
+    app.middleware("http")(simulation_rate_limit)
 
 
 # Root Endpoint
@@ -59,7 +73,8 @@ def root():
 def health_check():
     return {
         "status": "healthy",
-        "service": "DNSGuard Backend"
+        "service": "DNSGuard Backend",
+        "mode": APP_MODE
     }
 
 
@@ -301,6 +316,15 @@ class DNSEvent(BaseModel):
 # Store DNS Event
 @app.post("/api/events", status_code=201)
 def create_dns_event(event: DNSEvent):
+
+    if DEMO_MODE:
+        raise HTTPException(
+            status_code=403,
+            detail=(
+                "Direct DNS event submission is "
+                "disabled in public demo mode."
+            )
+        )
 
     data = event.model_dump(mode="json")
 

@@ -1,4 +1,3 @@
-
 import os
 from pathlib import Path
 from ipaddress import ip_address
@@ -15,10 +14,30 @@ APP_NAME = "DNSGuard API"
 APP_VERSION = "1.1.0"
 
 
+# Application operating mode
+
+APP_MODE = os.getenv(
+    "DNSGUARD_MODE",
+    "local"
+).strip().lower()
+
+if APP_MODE not in {"local", "demo"}:
+    raise ValueError(
+        "DNSGUARD_MODE must be local or demo"
+    )
+
+DEMO_MODE = APP_MODE == "demo"
+
+
 # Database configuration
 
 DATABASE_DIR = BASE_DIR / "database"
-DATABASE_PATH = DATABASE_DIR / "dnsguard.db"
+
+DATABASE_PATH = DATABASE_DIR / (
+    "dnsguard_demo.db"
+    if DEMO_MODE
+    else "dnsguard.db"
+)
 
 
 # Logs configuration
@@ -43,7 +62,9 @@ TRUSTED_DNS_SERVERS = frozenset(
 )
 
 if not TRUSTED_DNS_SERVERS:
-    raise ValueError("At least one trusted DNS server is required")
+    raise ValueError(
+        "At least one trusted DNS server is required"
+    )
 
 
 # DNS anomaly thresholds
