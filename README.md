@@ -10,6 +10,7 @@
 ![SQLite](https://img.shields.io/badge/SQLite-Database-003B57)
 ![Tests](https://img.shields.io/badge/Tests-40%20Passed-brightgreen)
 ![Version](https://img.shields.io/badge/Version-1.1.0-blue)
+[![DNSGuard CI](https://github.com/Srujankumar022004/DNSGuard-Real-Time-DNS-Threat-Detection-and-Security-Analytics-Platform/actions/workflows/ci.yml/badge.svg)](https://github.com/Srujankumar022004/DNSGuard-Real-Time-DNS-Threat-Detection-and-Security-Analytics-Platform/actions/workflows/ci.yml)
 
 ## Project Overview
 
@@ -348,8 +349,7 @@ The GitHub Actions workflow is configured to perform:
 - TypeScript compilation
 - Production build artifact generation
 
-Local validation has passed. Remote CI execution must be
-verified after repository publication.
+Local and GitHub Actions CI validation passed successfully, including automated backend regression tests, frontend linting, TypeScript compilation, production build verification, and artifact uploads. The CI workflow uses Node.js 24-compatible GitHub Actions.
 
 ## Current Limitations
 
